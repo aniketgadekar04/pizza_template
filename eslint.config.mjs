@@ -20,7 +20,7 @@ export default defineConfig(
     },
     rules:{
       // 'no-console':'warn',
-      // 'dot-notation':'error'
+      'dot-notation':'error'
     }
   },
 );
