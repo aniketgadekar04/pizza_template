@@ -42,9 +42,9 @@
         "skipLibCheck": true,
         "esModuleInterop": true,
         "module": "commonjs",
-    "moduleResolution": "node",
-    "verbatimModuleSyntax": false,
-    "esModuleInterop": true,
-    "allowSyntheticDefaultImports": true
+        "moduleResolution": "node",
+        "verbatimModuleSyntax": false,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true
     }
 }
