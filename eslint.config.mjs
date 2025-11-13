@@ -5,30 +5,28 @@ import { defineConfig } from 'eslint/config'
 import tseslint from 'typescript-eslint'
 
 export default defineConfig({
-   extends: [
+    extends: [
         eslint.configs.recommended,
         ...tseslint.configs.recommendedTypeChecked,
     ],
-        ignores: [
-            'dist/**',
+    ignores: [
+        'dist/**',
         'node_modules',
         'eslint.config.mjs',
         'jest.config.js',
-        '**/*.spec.ts',      // <-- IMPORTANT FIX
-        '**/*.test.ts'       // <-- IMPORTANT FIX
-        ],
+        '**/*.spec.ts', // <-- IMPORTANT FIX
+        '**/*.test.ts', // <-- IMPORTANT FIX
+    ],
 
-
-    
-        languageOptions: {
-            parserOptions: {
-                projectService: true,
-                tsconfigRootDir: import.meta.dirname,
-            },
+    languageOptions: {
+        parserOptions: {
+            projectService: true,
+            tsconfigRootDir: import.meta.dirname,
         },
-        rules: {
-            // 'no-console':'error',
-            // 'dot-notation': 'error',
-            "@typescript-eslint/no-misused-promises":"off"
-        },
-    })
+    },
+    rules: {
+        // 'no-console':'error',
+        // 'dot-notation': 'error',
+        '@typescript-eslint/no-misused-promises': 'off',
+    },
+})
